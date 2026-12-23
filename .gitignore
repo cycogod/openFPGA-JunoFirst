@@ -1,0 +1,25 @@
+# Quartus build artifacts
+src/fpga/db/
+src/fpga/incremental_db/
+src/fpga/output_files/
+src/fpga/greybox_tmp/
+src/fpga/*.qws
+src/fpga/*.rpt
+src/fpga/*.smsg
+src/fpga/*.summary
+src/fpga/*.jdi
+src/fpga/*.pin
+src/fpga/*.sof
+src/fpga/*.rbf
+src/fpga/*.done
+src/fpga/*.qdf
+
+# Generated Pocket binaries and user ROMs (never commit copyrighted ROMs)
+dist/Cores/openfpga.JunoFirst/bitstream.rbf_r
+dist/Assets/junofirst/common/*.rom
+*.zip
+
+# Python / OS
+__pycache__/
+*.pyc
+.DS_Store

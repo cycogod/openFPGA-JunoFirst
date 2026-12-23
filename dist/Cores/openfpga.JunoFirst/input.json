@@ -1,0 +1,37 @@
+{
+    "input": {
+        "magic": "APF_VER_1",
+        "controllers": [
+            {
+                "type": "default",
+                "mappings": [
+                    {
+                        "id": 0,
+                        "name": "Fire",
+                        "key": "pad_btn_a"
+                    },
+                    {
+                        "id": 1,
+                        "name": "Warp",
+                        "key": "pad_btn_b"
+                    },
+                    {
+                        "id": 2,
+                        "name": "Coin",
+                        "key": "pad_btn_select"
+                    },
+                    {
+                        "id": 3,
+                        "name": "1P Start",
+                        "key": "pad_btn_start"
+                    },
+                    {
+                        "id": 4,
+                        "name": "2P Start",
+                        "key": "pad_btn_r"
+                    }
+                ]
+            }
+        ]
+    }
+}

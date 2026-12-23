@@ -1,0 +1,17 @@
+{
+    "data": {
+        "magic": "APF_VER_1",
+        "data_slots": [
+            {
+                "name": "ROM",
+                "id": 101,
+                "required": true,
+                "parameters": 2,
+                "filename": "junofrst.rom",
+                "size_exact": 106496,
+                "size_maximum": 106496,
+                "address": "0x00000000"
+            }
+        ]
+    }
+}

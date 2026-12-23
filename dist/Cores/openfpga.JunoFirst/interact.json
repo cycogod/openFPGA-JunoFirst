@@ -1,0 +1,122 @@
+{
+    "interact": {
+        "magic": "APF_VER_1",
+        "variables": [
+            {
+                "name": "Lives",
+                "id": 1,
+                "type": "list",
+                "enabled": true,
+                "persist": true,
+                "address": "0x10000000",
+                "writeonly": true,
+                "defaultval": 3,
+                "options": [
+                    { "value": 3, "name": "3" },
+                    { "value": 2, "name": "4" },
+                    { "value": 1, "name": "5" },
+                    { "value": 0, "name": "256 (Cheat)" }
+                ]
+            },
+            {
+                "name": "Difficulty",
+                "id": 2,
+                "type": "list",
+                "enabled": true,
+                "persist": true,
+                "address": "0x10000004",
+                "writeonly": true,
+                "defaultval": 7,
+                "options": [
+                    { "value": 7, "name": "1 (Easiest)" },
+                    { "value": 6, "name": "2" },
+                    { "value": 5, "name": "3" },
+                    { "value": 4, "name": "4" },
+                    { "value": 3, "name": "5" },
+                    { "value": 2, "name": "6" },
+                    { "value": 1, "name": "7" },
+                    { "value": 0, "name": "8 (Hardest)" }
+                ]
+            },
+            {
+                "name": "Cabinet",
+                "id": 3,
+                "type": "list",
+                "enabled": true,
+                "persist": true,
+                "address": "0x10000008",
+                "writeonly": true,
+                "defaultval": 0,
+                "options": [
+                    { "value": 0, "name": "Upright" },
+                    { "value": 1, "name": "Cocktail" }
+                ]
+            },
+            {
+                "name": "Demo Sounds",
+                "id": 4,
+                "type": "check",
+                "enabled": true,
+                "persist": true,
+                "writeonly": true,
+                "address": "0x1000000C",
+                "defaultval": 1,
+                "value": 1,
+                "value_off": 0,
+                "mask": "0xFFFFFFFE"
+            },
+            {
+                "name": "Coinage",
+                "id": 5,
+                "type": "list",
+                "enabled": true,
+                "persist": true,
+                "address": "0x10000010",
+                "writeonly": true,
+                "defaultval": 15,
+                "options": [
+                    { "value": 15, "name": "1 Coin / 1 Credit" },
+                    { "value": 0,  "name": "Free Play" },
+                    { "value": 14, "name": "1 Coin / 2 Credits" },
+                    { "value": 13, "name": "1 Coin / 3 Credits" },
+                    { "value": 8,  "name": "2 Coins / 1 Credit" }
+                ]
+            },
+            {
+                "name": "Flip Screen 180",
+                "id": 6,
+                "type": "check",
+                "enabled": true,
+                "persist": true,
+                "writeonly": true,
+                "address": "0x10000014",
+                "defaultval": 0,
+                "value": 1,
+                "value_off": 0,
+                "mask": "0xFFFFFFFE"
+            },
+            {
+                "name": "Service Mode",
+                "id": 7,
+                "type": "check",
+                "enabled": true,
+                "persist": true,
+                "writeonly": true,
+                "address": "0x10000018",
+                "defaultval": 0,
+                "value": 1,
+                "value_off": 0,
+                "mask": "0xFFFFFFFE"
+            },
+            {
+                "name": "Reset Core",
+                "id": 8,
+                "type": "action",
+                "enabled": true,
+                "address": "0x1000001C",
+                "value": 1
+            }
+        ],
+        "messages": []
+    }
+}
