@@ -764,3 +764,5 @@ mf_pllsound mp2 (
 );
 
 endmodule
+
+`default_nettype wire

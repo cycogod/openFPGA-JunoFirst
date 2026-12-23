@@ -473,3 +473,5 @@ core_top ic (
 
 endmodule
 
+`default_nettype wire
+
